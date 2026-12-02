@@ -35,7 +35,7 @@ Binary input returns the number of received bytes:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-mwf49.txt
 uvicorn src.transcriber.api:app --reload --port 8200
 ```
 
